@@ -1,4 +1,4 @@
-Welcome to the student_cheejus2 wiki!
+Welcome to the student_cheejus2 wiki for BCB420!
 
 #### Table of Contents 
 * [Info](#info)
@@ -14,6 +14,6 @@ Welcome to the student_cheejus2 wiki!
 ## Assessments
 
 ## Journal
-[Journal Entry #1 - Course Setup]
+[Course Journal](https://github.com/bcb420-2020/student_cheejus2/wiki)
 
 ## Insights
