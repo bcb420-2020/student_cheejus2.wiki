@@ -37,7 +37,7 @@ Creating Docker image:
 
 Creating Docker container:
 * Used command: `docker container create --name test_container bioconductor/release_core2:R3.6.0_Bioc3.9`
-* initially was using the -p flag as well but didn't seem to work
+* initially was using the `-p` flag as well but didn't seem to work
 
 ### Conclusion
 * May add more personal info to main wiki page
