@@ -45,13 +45,13 @@ Creating Docker container:
 * Play around with Docker more 
 
 
-# 2. Quiz Preparation
+## 2. Quiz Preparation
 
 
-# 3. Assignment 1
+## 3. Assignment 1
 
 
-# 4. Homework 1 - Allen Brain Institute
+## 4. Homework 1 - Allen Brain Institute
 
 ### Objective
 * Find annotation dataset
