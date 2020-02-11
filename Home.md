@@ -10,6 +10,7 @@ Welcome to the student_cheejus2 wiki for BCB420!
 * **Github Handle:** cheejus2
 * **Contact:** justincy.chee@mail.utoronto.ca
 * **Link to course general info page:** https://github.com/bcb420-2020/General_Course_Info/wiki
+* **Link to Student Wiki:** https://github.com/bcb420-2020/Student_Wiki/wiki
 
 ## Assessments
 
