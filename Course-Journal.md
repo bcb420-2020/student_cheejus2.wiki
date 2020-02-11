@@ -43,3 +43,22 @@ Creating Docker container:
 * May add more personal info to main wiki page
 * Create page for insights
 * Play around with Docker more 
+
+
+# 2. Quiz Preparation
+
+
+# 3. Assignment 1
+
+
+# 4. Homework 1 - Allen Brain Institute
+
+### Objective
+* Find annotation dataset
+* Determine further information about dataset
+
+### Time Estimate
+* **Estimated:** 2.0 hrs
+* **Taken:** 1.5 hrs
+* **Date Started:** 2020-01-09
+* **Date Completed:** 2020-01-09
