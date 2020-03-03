@@ -15,6 +15,6 @@ Welcome to the student_cheejus2 wiki for BCB420!
 ## Assessments
 
 ## Journal
-[Course Journal](https://github.com/bcb420-2020/student_cheejus2/wiki)
+[Course Journal](https://github.com/bcb420-2020/student_cheejus2/wiki/Course-Journal)
 
 ## Insights
