@@ -62,3 +62,8 @@ Creating Docker container:
 * **Taken:** 1.5 hrs
 * **Date Started:** 2020-01-09
 * **Date Completed:** 2020-01-09
+
+## 5. Homework 2
+
+
+## 6. Assignment 2
